@@ -4,7 +4,7 @@
   "version": "1.1",
   "authors": [
     {
-      "name": "⁷𝐌 𝐑𝐢𝐬𝐤",
+      "name": " 𝐑𝐢𝐬𝐤",
       "id": "1113130615630471290"
     }
   ],
@@ -34,16 +34,16 @@
       "#4b0410"
     ],
     "SCROLLBAR_THIN_THUMB": [
-      "transparent"
+      "#f20e34CC"
     ],
     "SCROLLBAR_THIN_TRACK": [
-      "transparent"
+      "#f20e3400"
     ],
     "SCROLLBAR_AUTO_THUMB": [
       "transparent"
     ],
     "SCROLLBAR_AUTO_TRACK": [
-      "#00000"
+      "#00000000"
     ],
     "CHANNELTEXTAREA_BACKGROUND": [
       "#290209"
