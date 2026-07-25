@@ -1,10 +1,10 @@
 {
-  "name": "Red Cherries 🍒 theme",
+  "name": "Redrries 🍒 theme",
   "description": "A Comfy Cherry theme with deep, richly saturated cherry-red accents on pure black background",
   "version": "1.1",
   "authors": [
     {
-      "name": "⁷𝐑𝐢𝐬𝐤",
+      "name": "⁷𝐌 𝐑𝐢𝐬𝐤",
       "id": "1113130615630471290"
     }
   ],
@@ -22,7 +22,7 @@
       "#570512"
     ],
     "BACKGROUND_FLOATING": [
-      "#000000F2"
+      "#00FF00"
     ],
     "BACKGROUND_MENTIONED": [
       "#3b030c28"
